@@ -1,0 +1,2 @@
+create a table 
+emp values(empid int ,name varchar(20),city varchar(10), sal bigmoney)
